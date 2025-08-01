@@ -7,10 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		C7357B532E3CBF09002BAD61 /* NeedleFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = C7357B522E3CBF09002BAD61 /* NeedleFoundation */; };
+		C7357B552E3CBF09002BAD61 /* NeedleFoundationTest in Frameworks */ = {isa = PBXBuildFile; productRef = C7357B542E3CBF09002BAD61 /* NeedleFoundationTest */; };
 		C75C46452E38F65B00CD8402 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = C75C46202E38F65B00CD8402 /* README.md */; };
 		C772E2AA2ACCB48C00D9AF59 /* AudioKitEX in Frameworks */ = {isa = PBXBuildFile; productRef = C772E2A92ACCB48C00D9AF59 /* AudioKitEX */; };
 		C772E2AD2ACCB53700D9AF59 /* SoundpipeAudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = C772E2AC2ACCB53700D9AF59 /* SoundpipeAudioKit */; };
 		C776C1292ACC4B2A00B797F0 /* AudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = C776C1282ACC4B2A00B797F0 /* AudioKit */; };
+		C77ABB622E39120C00DC69C4 /* Perception in Frameworks */ = {isa = PBXBuildFile; productRef = C77ABB612E39120C00DC69C4 /* Perception */; };
+		C77ABB642E39120C00DC69C4 /* PerceptionCore in Frameworks */ = {isa = PBXBuildFile; productRef = C77ABB632E39120C00DC69C4 /* PerceptionCore */; };
+		C77ABB782E3937C900DC69C4 /* CasePaths in Frameworks */ = {isa = PBXBuildFile; productRef = C77ABB772E3937C900DC69C4 /* CasePaths */; };
+		C77ABB7A2E3937C900DC69C4 /* CasePathsCore in Frameworks */ = {isa = PBXBuildFile; productRef = C77ABB792E3937C900DC69C4 /* CasePathsCore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -18,8 +24,18 @@
 		C75C46202E38F65B00CD8402 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C77ABB712E392D3F00DC69C4 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C71045152ACC47E000DB7E44 /* GuitarTuner */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		C75C468B2E38F66100CD8402 /* GuitarTuner */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = GuitarTuner; sourceTree = "<group>"; };
+		C75C468B2E38F66100CD8402 /* GuitarTuner */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (C77ABB712E392D3F00DC69C4 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = GuitarTuner; sourceTree = "<group>"; };
 		C75C46B62E38F66B00CD8402 /* Screenshots */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Screenshots; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
@@ -29,8 +45,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				C776C1292ACC4B2A00B797F0 /* AudioKit in Frameworks */,
+				C77ABB642E39120C00DC69C4 /* PerceptionCore in Frameworks */,
 				C772E2AA2ACCB48C00D9AF59 /* AudioKitEX in Frameworks */,
+				C77ABB7A2E3937C900DC69C4 /* CasePathsCore in Frameworks */,
+				C7357B532E3CBF09002BAD61 /* NeedleFoundation in Frameworks */,
 				C772E2AD2ACCB53700D9AF59 /* SoundpipeAudioKit in Frameworks */,
+				C77ABB622E39120C00DC69C4 /* Perception in Frameworks */,
+				C7357B552E3CBF09002BAD61 /* NeedleFoundationTest in Frameworks */,
+				C77ABB782E3937C900DC69C4 /* CasePaths in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +87,7 @@
 				C71045122ACC47E000DB7E44 /* Sources */,
 				C71045132ACC47E000DB7E44 /* Frameworks */,
 				C71045142ACC47E000DB7E44 /* Resources */,
+				C7357B562E3CBF55002BAD61 /* Needle */,
 			);
 			buildRules = (
 			);
@@ -79,6 +102,12 @@
 				C776C1282ACC4B2A00B797F0 /* AudioKit */,
 				C772E2A92ACCB48C00D9AF59 /* AudioKitEX */,
 				C772E2AC2ACCB53700D9AF59 /* SoundpipeAudioKit */,
+				C77ABB612E39120C00DC69C4 /* Perception */,
+				C77ABB632E39120C00DC69C4 /* PerceptionCore */,
+				C77ABB772E3937C900DC69C4 /* CasePaths */,
+				C77ABB792E3937C900DC69C4 /* CasePathsCore */,
+				C7357B522E3CBF09002BAD61 /* NeedleFoundation */,
+				C7357B542E3CBF09002BAD61 /* NeedleFoundationTest */,
 			);
 			productName = GuitarTunerApp;
 			productReference = C71045162ACC47E000DB7E44 /* GuitarTuner.app */;
@@ -112,6 +141,9 @@
 				C776C1272ACC4B2A00B797F0 /* XCRemoteSwiftPackageReference "AudioKit" */,
 				C772E2A82ACCB48C00D9AF59 /* XCRemoteSwiftPackageReference "AudioKitEX" */,
 				C772E2AB2ACCB53700D9AF59 /* XCRemoteSwiftPackageReference "SoundpipeAudioKit" */,
+				C77ABB602E39120C00DC69C4 /* XCRemoteSwiftPackageReference "swift-perception" */,
+				C77ABB762E3937C900DC69C4 /* XCRemoteSwiftPackageReference "swift-case-paths" */,
+				C7357B512E3CBF09002BAD61 /* XCRemoteSwiftPackageReference "needle" */,
 			);
 			productRefGroup = C71045172ACC47E000DB7E44 /* Products */;
 			projectDirPath = "";
@@ -132,6 +164,27 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		C7357B562E3CBF55002BAD61 /* Needle */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = Needle;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"$PATH:/opt/homebrew/bin\"\n\nif which needle; then\n    SOURCEKIT_LOGGING=0 && needle generate $SRCROOT/$TARGETNAME/Resources/NeedleGenerated.swift $SRCROOT/$TARGETNAME\nelse\n  echo \"warning: Needle not installed, download from https://github.com/uber/needle using Homebrew\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		C71045122ACC47E000DB7E44 /* Sources */ = {
@@ -270,6 +323,8 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = YV94F8SKGT;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = GuitarTuner/Info.plist;
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Microphone permission is used to capture Input Device and/or System Audio streams.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -302,6 +357,8 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = YV94F8SKGT;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = GuitarTuner/Info.plist;
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Microphone permission is used to capture Input Device and/or System Audio streams.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -350,6 +407,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		C7357B512E3CBF09002BAD61 /* XCRemoteSwiftPackageReference "needle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/uber/needle.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.25.1;
+			};
+		};
 		C772E2A82ACCB48C00D9AF59 /* XCRemoteSwiftPackageReference "AudioKitEX" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/AudioKit/AudioKitEX.git";
@@ -374,9 +439,35 @@
 				minimumVersion = 5.0.0;
 			};
 		};
+		C77ABB602E39120C00DC69C4 /* XCRemoteSwiftPackageReference "swift-perception" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-perception.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.6.0;
+			};
+		};
+		C77ABB762E3937C900DC69C4 /* XCRemoteSwiftPackageReference "swift-case-paths" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-case-paths";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.7.1;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		C7357B522E3CBF09002BAD61 /* NeedleFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C7357B512E3CBF09002BAD61 /* XCRemoteSwiftPackageReference "needle" */;
+			productName = NeedleFoundation;
+		};
+		C7357B542E3CBF09002BAD61 /* NeedleFoundationTest */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C7357B512E3CBF09002BAD61 /* XCRemoteSwiftPackageReference "needle" */;
+			productName = NeedleFoundationTest;
+		};
 		C772E2A92ACCB48C00D9AF59 /* AudioKitEX */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = C772E2A82ACCB48C00D9AF59 /* XCRemoteSwiftPackageReference "AudioKitEX" */;
@@ -391,6 +482,26 @@
 			isa = XCSwiftPackageProductDependency;
 			package = C776C1272ACC4B2A00B797F0 /* XCRemoteSwiftPackageReference "AudioKit" */;
 			productName = AudioKit;
+		};
+		C77ABB612E39120C00DC69C4 /* Perception */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C77ABB602E39120C00DC69C4 /* XCRemoteSwiftPackageReference "swift-perception" */;
+			productName = Perception;
+		};
+		C77ABB632E39120C00DC69C4 /* PerceptionCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C77ABB602E39120C00DC69C4 /* XCRemoteSwiftPackageReference "swift-perception" */;
+			productName = PerceptionCore;
+		};
+		C77ABB772E3937C900DC69C4 /* CasePaths */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C77ABB762E3937C900DC69C4 /* XCRemoteSwiftPackageReference "swift-case-paths" */;
+			productName = CasePaths;
+		};
+		C77ABB792E3937C900DC69C4 /* CasePathsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C77ABB762E3937C900DC69C4 /* XCRemoteSwiftPackageReference "swift-case-paths" */;
+			productName = CasePathsCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
